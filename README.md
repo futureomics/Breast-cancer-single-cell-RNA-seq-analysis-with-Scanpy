@@ -39,6 +39,11 @@ The notebook discovered 69 samples and selected the first four with `SUBSET_GSMS
 
 Leiden clustering produced **14 clusters** (0–13). The cluster 0 enrichment test returned **no significant GO Biological Process terms**. These observations describe the saved subset only.
 
+<img width="996" height="1826" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/250fe5d5-87df-45cb-a99c-3cbb1aff196c" />
+
+
+
+
 ## Run in Google Colab
 
 1. Open [Google Colab](https://colab.research.google.com/) and select **File → Upload notebook**. Choose `Untitled57.ipynb`.
