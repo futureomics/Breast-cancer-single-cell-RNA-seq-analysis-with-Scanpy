@@ -93,6 +93,28 @@ adata.write_h5ad(RESULTS / "GSE161529_annotated.h5ad")
 ```
 
 
+
+<img width="4512" height="1435" alt="download" src="https://github.com/user-attachments/assets/39f0a155-4be5-4616-a74b-2993f582f2ee" />
+
+
+
+<img width="1484" height="2080" alt="download (1)" src="https://github.com/user-attachments/assets/dd993045-c112-4c58-805e-caa4273b7d60" />
+
+
+<img width="2145" height="1131" alt="download (2)" src="https://github.com/user-attachments/assets/710facc1-ee86-44c0-a8d2-2fd2177b1656" />
+
+
+<img width="1403" height="1115" alt="download (3)" src="https://github.com/user-attachments/assets/aaf3432e-aaf0-40c3-a892-296bcdf87f84" />
+
+<img width="10373" height="1606" alt="download (4)" src="https://github.com/user-attachments/assets/0b020a11-018b-4539-885b-6a715571246c" />
+
+
+<img width="11354" height="868" alt="download (5)" src="https://github.com/user-attachments/assets/b5af1d31-de1e-4303-bdd1-dc25c630a2aa" />
+
+
+
+
+
 **👩‍🔬 Author**
 Dr. Nilofer Shaikh
 
