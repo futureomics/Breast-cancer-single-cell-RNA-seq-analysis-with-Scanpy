@@ -4,12 +4,29 @@
 
 This Google Colab notebook explores how cells cluster by gene expression in four samples from GSE161529. It uses Scanpy to visualize cell neighborhoods, rank markers for each cluster and compare their expression with breast tissue and immune cell markers. A final GSEApy analysis tests for enriched biological processes in cluster 0.
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
+
+# 🧬 Breast Cancer Single-Cell RNA Sequencing Analysis
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Bioinformatics](https://img.shields.io/badge/Bioinformatics-Genomics-green)
-![Google Colab](https://img.shields.io/badge/Google-Colab-orange)
-![BCFtools](https://img.shields.io/badge/Variant%20Calling-BCFtools-purple)
-![SnpEff](https://img.shields.io/badge/Annotation-SnpEff-red)
-![NGS](https://img.shields.io/badge/NGS-Whole%20Genome%20Sequencing-blue) 
+![Google Colab](https://img.shields.io/badge/Google-Colab-orange?logo=googlecolab&logoColor=white)
+![scRNA-seq](https://img.shields.io/badge/Sequencing-scRNA--seq-blueviolet)
+![Scanpy](https://img.shields.io/badge/Analysis-Scanpy-purple)
+![AnnData](https://img.shields.io/badge/Data-AnnData-teal)
+![Breast Cancer](https://img.shields.io/badge/Cancer-Breast%20Cancer-ff69b4)
+[![GEO](https://img.shields.io/badge/NCBI%20GEO-GSE161529-blue)](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161529)
+![UMAP](https://img.shields.io/badge/Visualization-UMAP-orange)
+![Leiden](https://img.shields.io/badge/Clustering-Leiden-success)
+![PCA](https://img.shields.io/badge/Dimensionality%20Reduction-PCA-informational)
+![DEG](https://img.shields.io/badge/Differential%20Expression-Wilcoxon-red)
+![GSEApy](https://img.shields.io/badge/Enrichment-GSEApy-darkgreen)
+![GO](https://img.shields.io/badge/Functional%20Analysis-Gene%20Ontology-purple)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy&logoColor=white)
+[![YouTube](https://img.shields.io/badge/YouTube-Future%20Omics-red?logo=youtube&logoColor=white)](https://www.youtube.com/@Bioinformatics_Made_Easy?sub_confirmation=1)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Dr.%20Nilofer%20Shaikh-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=iH5LZyUAAAAJ&hl=en)
+![Author](https://img.shields.io/badge/Author-Dr.%20Nilofer%20Shaikh-darkblue)
+
 
 ## Saved run
 
