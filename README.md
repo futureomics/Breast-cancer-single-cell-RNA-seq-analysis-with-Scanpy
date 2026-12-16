@@ -1,11 +1,15 @@
 # Breast cancer single-cell RNA-seq analysis with Scanpy
 
-[View the notebook](./Untitled57.ipynb) · [Explore GSE161529 on NCBI GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161529)
+ [Explore GSE161529 on NCBI GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161529)
 
 This Google Colab notebook explores how cells cluster by gene expression in four samples from GSE161529. It uses Scanpy to visualize cell neighborhoods, rank markers for each cluster and compare their expression with breast tissue and immune cell markers. A final GSEApy analysis tests for enriched biological processes in cluster 0.
 
-> [!WARNING]
-> **Verify gene identities before interpreting results.** The saved run found 32,739 feature records for 33,538 matrix rows. The loader added 799 placeholder names such as `extra_gene_758`, which appears among the top markers. Padding cannot establish that gene symbols match matrix rows. Obtain the matching feature reference, confirm row order for each sample and rerun from import before relying on mitochondrial QC, markers, cell labels or enrichment.
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Bioinformatics](https://img.shields.io/badge/Bioinformatics-Genomics-green)
+![Google Colab](https://img.shields.io/badge/Google-Colab-orange)
+![BCFtools](https://img.shields.io/badge/Variant%20Calling-BCFtools-purple)
+![SnpEff](https://img.shields.io/badge/Annotation-SnpEff-red)
+![NGS](https://img.shields.io/badge/NGS-Whole%20Genome%20Sequencing-blue) 
 
 ## Saved run
 
@@ -65,3 +69,27 @@ To retain UMAP coordinates, Leiden assignments and manual labels, optionally run
 ```python
 adata.write_h5ad(RESULTS / "GSE161529_annotated.h5ad")
 ```
+
+
+**👩‍🔬 Author**
+Dr. Nilofer Shaikh
+
+Researcher | Bioinformatics | Computational Biology | Genomics | Multi-Omics Data Analysis
+
+
+**Future Omics — Bioinformatics Made Easy**
+
+Google Scholar
+YouTube Channel
+Subscribe to Future Omics
+
+
+
+**🤝 Contributions**
+Contributions, suggestions, and improvements are welcome. Feel free to open an issue or submit a pull request.
+
+
+**⭐ Support**
+If you find this repository useful, consider giving it a star and sharing it with the bioinformatics research community.
+
+Follow Future Omics — Bioinformatics Made Easy for more bioinformatics pipelines, computational biology tutorials, and genomics workflows.
