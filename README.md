@@ -46,7 +46,7 @@ Leiden clustering produced **14 clusters** (0–13). The cluster 0 enrichment te
 
 ## Run in Google Colab
 
-1. Open [Google Colab](https://colab.research.google.com/) and select **File → Upload notebook**. Choose `Untitled57.ipynb`.
+1. Open [Google Colab](https://colab.research.google.com/) and select **File → Upload notebook**. Choose `scRNA-seq Analysis.ipynb`.
 2. Run the installation cells. If the `bs4` import fails, run `%pip install beautifulsoup4` in a new cell.
 3. Run the download and extraction cells. The raw GEO archive is about 2.25 GB. Allow additional disk space for extraction, count matrices and results.
 4. Review the feature reference and sample selection in the loading cell. To analyze specific samples, replace `gsms[:4]` with an explicit list of GSM accessions. The subset selection happens after download.
